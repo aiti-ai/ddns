@@ -59,7 +59,7 @@
   "license": "MIT",
   "devDependencies": {
     "@types/node": "^26.1.2",
-    "typescript": "^5.8.3",
+    "typescript": "^7.0.0",
     "@aiti-ai/ddns-mocks": "file:mocks"
   },
   "repository": {
