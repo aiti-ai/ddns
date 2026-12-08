@@ -45,7 +45,7 @@ jobs:
 
       - uses: actions/setup-node@v4
         with:
-          node-version: 22
+          node-version: 26
           registry-url: "https://registry.npmjs.org"
 
       - name: Preflight — registry identity
@@ -85,7 +85,7 @@ jobs:
 
       - uses: actions/setup-node@v4
         with:
-          node-version: 22
+          node-version: 26
           registry-url: "https://registry.npmjs.org" # writes ~/.npmrc with NODE_AUTH_TOKEN
           cache: npm
 
